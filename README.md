@@ -88,3 +88,4 @@ Root logger-ийн level нь `DEBUG`.
 ## analysis.md
 
 Лог файлыг `grep`, `tail`, `awk` ашиглан шинжилсэн командуудын гаралтыг `analysis.md` файлд оруулсан.
+# lab11-log4j-tuwshinbold-egshiglen
